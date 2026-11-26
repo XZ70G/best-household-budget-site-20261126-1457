@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hearth &amp; Ledger — a household budget site for one Perth household: plan the month, track every expense, and watch savings goals grow.">
+<title>Hearth &amp; Ledger — Household Budget</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">H</span>
+      <span class="brand-text">Hearth <span class="amp">&amp;</span> Ledger</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/planner" data-route="planner">Budget planner</a>
+      <a href="#/expenses" data-route="expenses">Expenses</a>
+      <a href="#/goals" data-route="goals">Savings goals</a>
+      <a href="#/reports" data-route="reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Hearth &amp; Ledger — a household budget for a two-person home in Perth, Western Australia.
+    All figures on this site are example data for November 2026, shown so you can try every tool.
+    Your changes are saved in this browser only (localStorage) and never leave your device.</p>
+    <p><a href="#/">Dashboard</a> · <a href="#/planner">Budget planner</a> · <a href="#/expenses">Expenses</a> ·
+    <a href="#/goals">Savings goals</a> · <a href="#/reports">Reports</a></p>
+  </div>
+</footer>
+</body>
+</html>
